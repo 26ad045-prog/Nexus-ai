@@ -1,0 +1,4 @@
+date,location,rainfall,temperature,water,agriculture,healthcare,transport,energy,environment,population
+2026-01-01,Sample District A,55,50,40,45,35,30,35,40,50
+2026-01-02,Sample District A,72,64,68,61,42,65,58,63,57
+2026-01-03,Sample District B,28,77,59,70,48,25,74,66,44
